@@ -23,7 +23,7 @@ Jupyter Notebook with EDA, model building, testing and evaluation.
 ### Run from local:
 + Clone the repo
 ```
-    git clone https://github.com/joydeepkundu/marketing_campaign_eda.git
+    git clone https://github.com/joydeepkundu/e-commerce-topic-modeling.git
 ```
 + Install the dependencies from requirements.txt
 ```
